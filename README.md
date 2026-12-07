@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, Im Garvaansh and im an IT student,<br>Ive been exploring and looking into stuff in hope to pick up stuff and upskilling myself<br>
+Hi, Im Garvaansh, IT student at JSS mysuru,<br>Ive been exploring and looking into stuff in hope to upskill myself<br>
 
 
 ## 🌐 Socials:
